@@ -1,2 +1,1 @@
-Welcome to the WebhookTest wiki!
-Azure Function webhook integration.
+Welcome Azure Function webhook integration.
